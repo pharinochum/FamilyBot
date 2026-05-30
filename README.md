@@ -1,2 +1,2 @@
 # FamilyBot
-FamFinanceBot – Secure Family Budgeting &amp; Expense Tracker
+FamilyBot – Secure Family Budgeting &amp; Expense Tracker
